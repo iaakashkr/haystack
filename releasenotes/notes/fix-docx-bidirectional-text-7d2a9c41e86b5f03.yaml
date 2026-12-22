@@ -1,0 +1,5 @@
+---
+fixes:
+  - |
+    ``DOCXToDocument`` no longer drops text inside bidirectional wrappers (``w:dir`` and ``w:bdo``),
+    which Word uses for right-to-left text such as Hebrew or Arabic.
